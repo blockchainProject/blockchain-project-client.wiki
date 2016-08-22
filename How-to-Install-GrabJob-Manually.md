@@ -1,16 +1,11 @@
 # Installing GrabJob from the source
 
-
-
-Some of you may want to run OpenBazaar using the latest code, which means installing from the source code. This is much trickier to do and only recommend it if you know what you're doing. Since the VPS instructions are installing from source on Linux, below are instructions for installing on Windows and Mac OSX.
+Since the VPS instructions are installing from source on Linux, below are instructions for installing on Windows and Mac OSX.
 
 ## 4.1 Windows
+I am going to assume you have installed `git`, `python 2.7` and `pip` into your computer and added them to your `$PATH`.
 
-You will need some basic knowledge of the command line to do this. You can easily access the terminal/command line from Windows Explorer within a desired location of interest if you type in `cmd` in the address bar.
-
-I am also going to assume you have installed `git`, `python 2.7` and `pip` into your computer and added them to your `$PATH`.
-
-### Install Dependencies for the OpenBazaar Server
+### Install Dependencies for the GrabJob Server
 
 *   Install `setuptools`
     *   Download the `ez_setup.py` file from [https://pypi.python.org/pypi/setuptools](https://pypi.python.org/pypi/setuptools)
@@ -26,14 +21,14 @@ I am also going to assume you have installed `git`, `python 2.7` and `pip` into 
 *   Install OpenSSL for Windows
     *   Download and install from [https://slproweb.com/download/Win64OpenSSL-1_0_2g.exe](https://slproweb.com/download/Win64OpenSSL-1_0_2g.exe)
 
-### Install Dependencies for the OpenBazaar Client
+### Install Dependencies for the GrabJob Client
 
 *   Install NodeJS
     *   Download and install from [https://nodejs.org/en/](https://nodejs.org/en/)
 
 ## 4.2 OSX
 
-### Install Dependencies for the OpenBazaar Server
+### Install Dependencies for the GrabJob Server
 
 *   Install Xcode command line tools
     *   Open the terminal and type: `xcode-select --install`
@@ -49,7 +44,7 @@ I am also going to assume you have installed `git`, `python 2.7` and `pip` into 
 *   Install cryptography library (_El Capitan_)
     *   `sudo env LDFLAGS="-L$(brew --prefix openssl)/lib" CFLAGS="-I$(brew --prefix openssl)/include" pip install cryptography`
 
-### Install Dependencies for the OpenBazaar Client
+### Install Dependencies for the GrabJob Client
 
 *   Install Node
     *   `brew install node`
@@ -58,9 +53,9 @@ I am also going to assume you have installed `git`, `python 2.7` and `pip` into 
 
 ## 4.3 Linux
 
-The instructions for installing OpenBazaar-Server in Linux are identical to setting a node up on a VPS. However, there are unique installation scripts depending on the version of Ubuntu or Debian that you are running, which you can find [here](https://gist.github.com/drwasho/63d8e4189b3f1ce9ebb433ebce790c8d).
+The instructions for installing GrabJob-Server in Linux are identical to setting a node up on a VPS. However, there are unique installation scripts depending on the version of Ubuntu or Debian that you are running, which you can find [here](https://gist.github.com/drwasho/63d8e4189b3f1ce9ebb433ebce790c8d).
 
-### Install Dependencies for the OpenBazaar Client
+### Install Dependencies for the GrabJob Client
 
 *   Install npm
     *   `sudo apt-get install npm`
@@ -71,15 +66,15 @@ The instructions for installing OpenBazaar-Server in Linux are identical to sett
 *   Install Electron-prebuilt
     *   `npm install electron-prebuilt`
 *   Clone the client repository into a directory of your choice
-    *   `git clone`[`https://github.com/OpenBazaar/OpenBazaar-Client.git`](https://github.com/OpenBazaar/OpenBazaar-Client.git)
+    *   `git clone`[`https://github.com/blockchainProject/blockchain-project-client.git`](https://github.com/blockchainProject/blockchain-project-client.git)
     *   Navigate into the new folder you just created
-    *   `cd OpenBazaar-Client`
+    *   `cd blockchain-project-client`
 *   Install the client
     *   `npm install`
 *   Run the client
     *   `npm start`
 
-## 4.4 Install the OpenBazaar Server (all OS's)
+## 4.4 Install the GrabJob Server (all OS's)
 
 1.  Install OpenBazaar server repository somewhere on your computer
     1.  **Note:** if you ran the script above, you do not need to do this step.
@@ -116,9 +111,9 @@ The instructions for installing OpenBazaar-Server in Linux are identical to sett
 ## 4.4 Install the OpenBazaar Client (all OS's)
 
 1.  Clone the client repository into a directory of your choice
-    1.  `git clone`[`https://github.com/OpenBazaar/OpenBazaar-Client.git`](https://github.com/OpenBazaar/OpenBazaar-Client.git)
+    1.  `git clone`[`https://github.com/blockchainProject/blockchain-project-client.git`](https://github.com/blockchainProject/blockchain-project-client.git)
 2.  Navigate into the new folder you just created
-    1.  `cd OpenBazaar-Client`
+    1.  `cd blockchain-project-client`
 3.  Install the client
     1.  `npm install`
 4.  Run the client
@@ -131,7 +126,7 @@ The instructions for installing OpenBazaar-Server in Linux are identical to sett
 ## 4.5 Updating the Server and Client Components
 
 *   Make sure the server or client are shutdown
-*   Open the terminal and type `git pull` in the `OpenBazaar-Server` or`OpenBazaar-Client` folders
+*   Open the terminal and type `git pull` in the `OpenBazaar-Server` or`blockchain-project-client` folders
 *   Check for regular updates on a daily basis
 
 ## 4.6 Setup SSL
