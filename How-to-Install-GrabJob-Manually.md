@@ -3,7 +3,7 @@ I am also going to assume you have installed git, python 2.7 and pip into your c
 ## OSX
 ### INSTALL DEPENDENCIES FOR THE GRABJOB SERVER
 - Install Xcode command line tools
-Open the terminal and type: xcode-select --install
+-- Open the terminal and type: xcode-select --install
 - Install homebrew
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew update
