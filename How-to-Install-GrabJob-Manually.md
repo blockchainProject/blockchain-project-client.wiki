@@ -1,5 +1,7 @@
+I am also going to assume you have installed git, python 2.7 and pip into your computer and added them to your $PATH.
+
 ## OSX
-### INSTALL DEPENDENCIES FOR THE OPENBAZAAR SERVER
+### INSTALL DEPENDENCIES FOR THE GRABJOB SERVER
 - Install Xcode command line tools
 Open the terminal and type: xcode-select --install
 - Install homebrew
@@ -18,7 +20,6 @@ sudo env LDFLAGS="-L$(brew --prefix openssl)/lib" CFLAGS="-I$(brew --prefix open
 brew install node
 - Install npm
 brew install npm
-
 
 ## Windows
 ### INSTALL DEPENDENCIES FOR THE OPENBAZAAR SERVER
