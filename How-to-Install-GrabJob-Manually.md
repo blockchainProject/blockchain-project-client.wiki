@@ -1,91 +1,141 @@
-I am also going to assume you have installed git, python 2.7 and pip into your computer and added them to your $PATH.
-
-## OSX
-### INSTALL DEPENDENCIES FOR THE GRABJOB SERVER
-- Install Xcode command line tools
--- Open the terminal and type: xcode-select --install
-- Install homebrew
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-brew update
-brew doctor
-- Install git, libffi, openssl, and python
-brew install git
-brew install openssl
-brew install libffi
-brew install python
-- Install cryptography library (El Capitan)
-sudo env LDFLAGS="-L$(brew --prefix openssl)/lib" CFLAGS="-I$(brew --prefix openssl)/include" pip install cryptography
-### INSTALL DEPENDENCIES FOR THE OPENBAZAAR CLIENT
-- Install Node
-brew install node
-- Install npm
-brew install npm
-
-## Windows
-### INSTALL DEPENDENCIES FOR THE OPENBAZAAR SERVER
-- Install setuptools
-Download the ez_setup.py file from https://pypi.python.org/pypi/setuptools
-Doesn't matter where you download it to, but open the terminal and install it: python ez_setup.py
-- Install Microsoft C++ compiler for Python 2.7
-Download and install from https://www.microsoft.com/en-au/download/details.aspx?id=44266
-- Install miniupnpc
-Download the file from https://openbazaar.org/downloads/miniupnpc-1.9-cp27-none-win_amd64.whl
-Open the terminal and install: pip install miniupnpc-1.9-cp27-none-win_amd64.whl
-- Install pynacl
-Download the file from https://openbazaar.org/downloads/PyNaCl-0.3.0-cp27-none-win_amd64.whl
-Open the terminal and install: pip install PyNaCl-0.3.0-cp27-none-win_amd64.whl
-- Install OpenSSL for Windows
-Download and install from https://slproweb.com/download/Win64OpenSSL-1_0_2g.exe
-### INSTALL DEPENDENCIES FOR THE OPENBAZAAR CLIENT
-- Install NodeJS
-Download and install from https://nodejs.org/en/
+# Installing GrabJob from the source
 
 
-## Install the OpenBazaar Server (all OS's)
-Install OpenBazaar server repository somewhere on your computer
-Note: if you ran the script above, you do not need to do this step.
-git clone https://github.com/OpenBazaar/OpenBazaar-Server.git
-Navigate to the newly created OpenBazaar-Server folder
-cd OpenBazaar-Server
-Install other dependencies
-pip install -r requirements.txt
-Lookout for potential errors; if there are, go to our #installation-issues channel on the OpenBazaar Slack so we can help you
-Rerun this command if you had to fix any bugs
-Setup authentication
-Open the ob.cfg file in the OpenBazaar-Server folder
-If you only have a terminal if you're using Linux, you can open it using nano (if you don't have it, sudo apt-get install nano)
-nano ob.cfg
-Scroll down until you find these lines:
-#USERNAME = username
-#PASSWORD = password
-Remove the # in front of USERNAME and PASSWORD
-Change the username and password to whatever you want, for example:
-USERNAME = drwasho
-PASSWORD = password
-Run the server
-python openbazaard.py start
-Other flags you may want to use:
--d (daemon) runs the server as a background process
--a allows you to permit a specific IP address to make REST andWebsocket API calls
-If you want to make your server accessible from anywhere, set the ip address to 0.0.0.0
-The server can only be accessed with the proper authentication settings, which you should have set in Step 5!
-Example of how I run my node: python openbazaard.py start -da 0.0.0.0
-If you want to stop the server, you need to open a second terminal at the server's location (if the server isn't running in the background) and type: python openbazaard.py stop
-This shuts down the server properly and you won't get any weird connectivity issues if you try to start the server again immediately
-You can also restart the server with: python openbazaard.py restart
 
+Some of you may want to run OpenBazaar using the latest code, which means installing from the source code. This is much trickier to do and only recommend it if you know what you're doing. Since the VPS instructions are installing from source on Linux, below are instructions for installing on Windows and Mac OSX.
 
-## Install the OpenBazaar Client (all OS's)
-Clone the client repository into a directory of your choice
-git clonehttps://github.com/OpenBazaar/OpenBazaar-Client.git
-Navigate into the new folder you just created
-cd OpenBazaar-Client
-Install the client
-npm install
-Run the client
-npm start
-The OpenBazaar server must be running for the Client to work properly. It will start by searching for the server running onlocalhost.
-If it fails to connect, a modal will pop-up allowing you to change the location of the server (if not localhost), ports (you shouldn't have to change these), and the username & password.
-Make sure that the username and password match what you entered in ob.cfg
-If you are running the server for the first time, it may take a minute or so to connect as the server is generating a GUID (OpenBazaar address). Be patient!
+## 4.1 Windows
+
+You will need some basic knowledge of the command line to do this. You can easily access the terminal/command line from Windows Explorer within a desired location of interest if you type in `cmd` in the address bar.
+
+I am also going to assume you have installed `git`, `python 2.7` and `pip` into your computer and added them to your `$PATH`.
+
+### Install Dependencies for the OpenBazaar Server
+
+*   Install `setuptools`
+    *   Download the `ez_setup.py` file from [https://pypi.python.org/pypi/setuptools](https://pypi.python.org/pypi/setuptools)
+    *   Doesn't matter where you download it to, but open the terminal and install it: `python ez_setup.py`
+*   Install Microsoft C++ compiler for Python 2.7
+    *   Download and install from [https://www.microsoft.com/en-au/download/details.aspx?id=44266](https://www.microsoft.com/en-au/download/details.aspx?id=44266)
+*   Install `miniupnpc`
+    *   Download the file from [https://openbazaar.org/downloads/miniupnpc-1.9-cp27-none-win_amd64.whl](https://openbazaar.org/downloads/miniupnpc-1.9-cp27-none-win_amd64.whl)
+    *   Open the terminal and install: `pip install miniupnpc-1.9-cp27-none-win_amd64.whl`
+*   Install `pynacl`
+    *   Download the file from [https://openbazaar.org/downloads/PyNaCl-0.3.0-cp27-none-win_amd64.whl](https://openbazaar.org/downloads/PyNaCl-0.3.0-cp27-none-win_amd64.whl)
+    *   Open the terminal and install: `pip install PyNaCl-0.3.0-cp27-none-win_amd64.whl`
+*   Install OpenSSL for Windows
+    *   Download and install from [https://slproweb.com/download/Win64OpenSSL-1_0_2g.exe](https://slproweb.com/download/Win64OpenSSL-1_0_2g.exe)
+
+### Install Dependencies for the OpenBazaar Client
+
+*   Install NodeJS
+    *   Download and install from [https://nodejs.org/en/](https://nodejs.org/en/)
+
+## 4.2 OSX
+
+### Install Dependencies for the OpenBazaar Server
+
+*   Install Xcode command line tools
+    *   Open the terminal and type: `xcode-select --install`
+*   Install homebrew
+    *   `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+    *   `brew update`
+    *   `brew doctor`
+*   Install `git`, `libffi`, `openssl`, and `python`
+    *   `brew install git`
+    *   `brew install openssl`
+    *   `brew install libffi`
+    *   `brew install python`
+*   Install cryptography library (_El Capitan_)
+    *   `sudo env LDFLAGS="-L$(brew --prefix openssl)/lib" CFLAGS="-I$(brew --prefix openssl)/include" pip install cryptography`
+
+### Install Dependencies for the OpenBazaar Client
+
+*   Install Node
+    *   `brew install node`
+*   Install npm
+    *   `brew install npm`
+
+## 4.3 Linux
+
+The instructions for installing OpenBazaar-Server in Linux are identical to setting a node up on a VPS. However, there are unique installation scripts depending on the version of Ubuntu or Debian that you are running, which you can find [here](https://gist.github.com/drwasho/63d8e4189b3f1ce9ebb433ebce790c8d).
+
+### Install Dependencies for the OpenBazaar Client
+
+*   Install npm
+    *   `sudo apt-get install npm`
+*   Install NodeJS
+    *   `curl -sL` [`https://deb.nodesource.com/setup_0.12`](https://deb.nodesource.com/setup_0.12) `| sudo bash -`
+    *   `sudo apt-get install -y nodejs`
+    *   If you have problems install NodeJS in Linux, follow [these instructions](https://github.com/nodejs/node-v0.x-archive/wiki/Installing-Node.js-via-package-manager?utm_source=%5Bdeliciuos%5D&utm_medium=twitter)
+*   Install Electron-prebuilt
+    *   `npm install electron-prebuilt`
+*   Clone the client repository into a directory of your choice
+    *   `git clone`[`https://github.com/OpenBazaar/OpenBazaar-Client.git`](https://github.com/OpenBazaar/OpenBazaar-Client.git)
+    *   Navigate into the new folder you just created
+    *   `cd OpenBazaar-Client`
+*   Install the client
+    *   `npm install`
+*   Run the client
+    *   `npm start`
+
+## 4.4 Install the OpenBazaar Server (all OS's)
+
+1.  Install OpenBazaar server repository somewhere on your computer
+    1.  **Note:** if you ran the script above, you do not need to do this step.
+    2.  `git clone` [`https://github.com/OpenBazaar/OpenBazaar-Server.git`](https://github.com/OpenBazaar/OpenBazaar-Server.git)
+    3.  Navigate to the newly created `OpenBazaar-Server folder`
+        1.  `cd OpenBazaar-Server`
+    4.  Install other dependencies
+        1.  `pip install -r requirements.txt`
+        2.  Lookout for potential errors; if there are, go to our #installation-issues channel on the OpenBazaar Slack so we can help you
+            1.  Rerun this command if you had to fix any bugs
+2.  Setup authentication
+    1.  Open the `ob.cfg` file in the `OpenBazaar-Server` folder
+        1.  If you only have a terminal if you're using Linux, you can open it using `nano` (if you don't have it, `sudo apt-get install nano`)
+            1.  `nano ob.cfg`
+        2.  Scroll down until you find these lines:
+            1.  `#USERNAME = username`
+            2.  `#PASSWORD = password`
+        3.  Remove the `#` in front of USERNAME and PASSWORD
+        4.  Change the username and password to whatever you want, for example:
+            1.  `USERNAME = drwasho`
+            2.  `PASSWORD = password`
+3.  Run the server
+    1.  `python openbazaard.py start`
+    2.  Other flags you may want to use:
+        1.  `-d` (daemon) runs the server as a background process
+        2.  `-a` allows you to permit a specific IP address to make `REST` and`Websocket` API calls
+            1.  If you want to make your server accessible from _anywhere_, set the ip address to `0.0.0.0`
+            2.  The server can only be accessed with the proper authentication settings, which you should have set in Step 5!
+        3.  Example of how I run my node: `python openbazaard.py start -da 0.0.0.0`
+    3.  If you want to stop the server, you need to open a second terminal at the server's location (if the server isn't running in the background) and type: `python openbazaard.py stop`
+        1.  This shuts down the server properly and you won't get any weird connectivity issues if you try to start the server again immediately
+        2.  You can also restart the server with: `python openbazaard.py restart`
+
+## 4.4 Install the OpenBazaar Client (all OS's)
+
+1.  Clone the client repository into a directory of your choice
+    1.  `git clone`[`https://github.com/OpenBazaar/OpenBazaar-Client.git`](https://github.com/OpenBazaar/OpenBazaar-Client.git)
+2.  Navigate into the new folder you just created
+    1.  `cd OpenBazaar-Client`
+3.  Install the client
+    1.  `npm install`
+4.  Run the client
+    1.  `npm start`
+    2.  The OpenBazaar server must be running for the Client to work properly. It will start by searching for the server running on`localhost`.
+    3.  If it fails to connect, a modal will pop-up allowing you to change the location of the server (if not `localhost`), ports (you shouldn't have to change these), and the username & password.
+        1.  Make sure that the username and password match what you entered in `ob.cfg`
+    4.  If you are running the server for the first time, it may take a minute or so to connect as the server is generating a GUID (OpenBazaar address). Be patient!
+
+## 4.5 Updating the Server and Client Components
+
+*   Make sure the server or client are shutdown
+*   Open the terminal and type `git pull` in the `OpenBazaar-Server` or`OpenBazaar-Client` folders
+*   Check for regular updates on a daily basis
+
+## 4.6 Setup SSL
+
+*   Instructions can be found here: [https://slack-files.com/T02FPGBKB-F0XK9ND2Q-fc5e6500a3](https://slack-files.com/T02FPGBKB-F0XK9ND2Q-fc5e6500a3).
+*   **Warning:** without an SSL connection to your remote node, you are vulnerable to MITM attacks and your authentication details are unencrypted. Do not run a remote node without SSL enabled!
 
