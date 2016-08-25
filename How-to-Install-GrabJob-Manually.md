@@ -76,17 +76,17 @@ The instructions for installing GrabJob-Server in Linux are identical to setting
 
 ## 4.4 Install the GrabJob Server (all OS's)
 
-1.  Install OpenBazaar server repository somewhere on your computer
+1.  Install GrabJob server repository somewhere on your computer
     1.  **Note:** if you ran the script above, you do not need to do this step.
-    2.  `git clone` [`https://github.com/OpenBazaar/OpenBazaar-Server.git`](https://github.com/OpenBazaar/OpenBazaar-Server.git)
-    3.  Navigate to the newly created `OpenBazaar-Server folder`
-        1.  `cd OpenBazaar-Server`
+    2.  `git clone` [`https://github.com/blockchainProject/blockchain-project-server.git`](https://github.com/blockchainProject/blockchain-project-server.git)
+    3.  Navigate to the newly created `blockchain-project-server folder`
+        1.  `cd blockchain-project-server`
     4.  Install other dependencies
         1.  `pip install -r requirements.txt`
-        2.  Lookout for potential errors; if there are, go to our #installation-issues channel on the OpenBazaar Slack so we can help you
+        2.  Lookout for potential errors; if there are, ask team members
             1.  Rerun this command if you had to fix any bugs
 2.  Setup authentication
-    1.  Open the `ob.cfg` file in the `OpenBazaar-Server` folder
+    1.  Open the `ob.cfg` file in the `blockchain-project-server` folder
         1.  If you only have a terminal if you're using Linux, you can open it using `nano` (if you don't have it, `sudo apt-get install nano`)
             1.  `nano ob.cfg`
         2.  Scroll down until you find these lines:
@@ -94,7 +94,7 @@ The instructions for installing GrabJob-Server in Linux are identical to setting
             2.  `#PASSWORD = password`
         3.  Remove the `#` in front of USERNAME and PASSWORD
         4.  Change the username and password to whatever you want, for example:
-            1.  `USERNAME = drwasho`
+            1.  `USERNAME = tai`
             2.  `PASSWORD = password`
 3.  Run the server
     1.  `python openbazaard.py start`
@@ -108,7 +108,7 @@ The instructions for installing GrabJob-Server in Linux are identical to setting
         1.  This shuts down the server properly and you won't get any weird connectivity issues if you try to start the server again immediately
         2.  You can also restart the server with: `python openbazaard.py restart`
 
-## 4.4 Install the OpenBazaar Client (all OS's)
+## 4.4 Install the GrabJob Client (all OS's)
 
 1.  Clone the client repository into a directory of your choice
     1.  `git clone`[`https://github.com/blockchainProject/blockchain-project-client.git`](https://github.com/blockchainProject/blockchain-project-client.git)
@@ -118,15 +118,15 @@ The instructions for installing GrabJob-Server in Linux are identical to setting
     1.  `npm install`
 4.  Run the client
     1.  `npm start`
-    2.  The OpenBazaar server must be running for the Client to work properly. It will start by searching for the server running on`localhost`.
+    2.  The GrabJob server must be running for the Client to work properly. It will start by searching for the server running on`localhost`.
     3.  If it fails to connect, a modal will pop-up allowing you to change the location of the server (if not `localhost`), ports (you shouldn't have to change these), and the username & password.
         1.  Make sure that the username and password match what you entered in `ob.cfg`
-    4.  If you are running the server for the first time, it may take a minute or so to connect as the server is generating a GUID (OpenBazaar address). Be patient!
+    4.  If you are running the server for the first time, it may take a minute or so to connect as the server is generating a GUID (GrabJob address). Be patient!
 
 ## 4.5 Updating the Server and Client Components
 
 *   Make sure the server or client are shutdown
-*   Open the terminal and type `git pull` in the `OpenBazaar-Server` or`blockchain-project-client` folders
+*   Open the terminal and type `git pull` in the `blockchain-project-server` or`blockchain-project-client` folders
 *   Check for regular updates on a daily basis
 
 ## 4.6 Setup SSL
