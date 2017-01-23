@@ -97,7 +97,7 @@ The instructions for installing GrabJob-Server in Linux are identical to setting
             1.  `USERNAME = tai`
             2.  `PASSWORD = password`
 3.  Run the server
-    1.  `python openbazaard.py start`
+    1.  `python openbazaard.py start` *once the server start running, jump to 4.4*
     2.  Other flags you may want to use:
         1.  `-d` (daemon) runs the server as a background process
         2.  `-a` allows you to permit a specific IP address to make `REST` and`Websocket` API calls
