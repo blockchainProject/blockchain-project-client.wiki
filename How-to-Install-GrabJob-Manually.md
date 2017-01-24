@@ -92,6 +92,7 @@ The instructions for installing GrabJob-Server in Linux are identical to setting
     1.  Open the `ob.cfg` file in the `blockchain-project-server` folder
         1.  If you only have a terminal if you're using Linux, you can open it using `nano` (if you don't have it, `sudo apt-get install nano`)
             1.  `nano ob.cfg`
+            2.  If you use Windows, you will need to access the folder manually and open it with a text editor
         2.  Scroll down until you find these lines:
             1.  `#USERNAME = username`
             2.  `#PASSWORD = password`
