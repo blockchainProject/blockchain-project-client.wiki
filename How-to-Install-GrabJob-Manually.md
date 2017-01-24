@@ -5,7 +5,7 @@ Since the VPS instructions are installing from source on Linux, below are instru
 ## 4.1 Windows
 I am going to assume you have installed `git`, `python 2.7` and `pip` into your computer and added them to your `$PATH`.
 
-If you will need to add your Python directory to the Environment variables to be able to use the python commands freely, you can follow these instructions to do so: 
+You will need to add your Python directory to the Environment variables to be able to use the python commands freely, you can follow these instructions to do so: 
 http://stackoverflow.com/questions/6318156/adding-python-path-on-windows-7 
 ### Install Dependencies for the GrabJob Server
 
