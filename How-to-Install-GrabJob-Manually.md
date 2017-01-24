@@ -102,7 +102,7 @@ The instructions for installing GrabJob-Server in Linux are identical to setting
             2.  `PASSWORD = password`
 3.  Run the server
     1.  `python openbazaard.py start` 
-*once the server start running, jump to 4.4*
+*once the server start running, jump to [4.4](https://github.com/blockchainProject/blockchain-project-client/wiki/How-to-Install-GrabJob-Manually#44-install-the-grabjob-server-all-oss)*
     2.  Other flags you may want to use:
         1.  `-d` (daemon) runs the server as a background process
         2.  `-a` allows you to permit a specific IP address to make `REST` and`Websocket` API calls
