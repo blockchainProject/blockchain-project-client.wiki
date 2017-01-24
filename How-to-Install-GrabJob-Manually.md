@@ -19,7 +19,7 @@ I am going to assume you have installed `git`, `python 2.7` and `pip` into your 
     *   Download the file from [https://openbazaar.org/downloads/PyNaCl-0.3.0-cp27-none-win_amd64.whl](https://openbazaar.org/downloads/PyNaCl-0.3.0-cp27-none-win_amd64.whl)
     *   Open the terminal and install: `python -m pip install PyNaCl-0.3.0-cp27-none-win_amd64.whl`
 *   Install OpenSSL for Windows
-    *   Download and install from [https://slproweb.com/download/Win64OpenSSL-1_0_2g.exe](https://slproweb.com/download/Win64OpenSSL-1_0_2g.exe)
+    *   Download and install Win64 OpenSSL v1.0.2j from [https://slproweb.com/products/Win32OpenSSL.html](https://slproweb.com/products/Win32OpenSSL.html)
 
 ### Install Dependencies for the GrabJob Client
 
