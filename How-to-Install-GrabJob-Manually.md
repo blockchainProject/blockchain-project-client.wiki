@@ -83,7 +83,8 @@ The instructions for installing GrabJob-Server in Linux are identical to setting
         1.  `cd blockchain-project-server`
     4.  Install other dependencies
         1.  `pip install -r requirements.txt`
-        2.  Lookout for potential errors; if there are, ask team members
+        2.  [create a virtual environment](https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/) if it doesn't work   
+        3.  Lookout for potential errors; if there are, ask team members
             1.  Rerun this command if you had to fix any bugs
 2.  Setup authentication
     1.  Open the `ob.cfg` file in the `blockchain-project-server` folder
