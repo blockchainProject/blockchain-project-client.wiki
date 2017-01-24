@@ -14,10 +14,10 @@ I am going to assume you have installed `git`, `python 2.7` and `pip` into your 
     *   Download and install from [https://www.microsoft.com/en-au/download/details.aspx?id=44266](https://www.microsoft.com/en-au/download/details.aspx?id=44266)
 *   Install `miniupnpc`
     *   Download the file from [https://openbazaar.org/downloads/miniupnpc-1.9-cp27-none-win_amd64.whl](https://openbazaar.org/downloads/miniupnpc-1.9-cp27-none-win_amd64.whl)
-    *   Open the terminal and install: `pip install miniupnpc-1.9-cp27-none-win_amd64.whl`
+    *   Open the terminal and install: `python -m pip install miniupnpc-1.9-cp27-none-win_amd64.whl`
 *   Install `pynacl`
     *   Download the file from [https://openbazaar.org/downloads/PyNaCl-0.3.0-cp27-none-win_amd64.whl](https://openbazaar.org/downloads/PyNaCl-0.3.0-cp27-none-win_amd64.whl)
-    *   Open the terminal and install: `pip install PyNaCl-0.3.0-cp27-none-win_amd64.whl`
+    *   Open the terminal and install: `python -m pip install PyNaCl-0.3.0-cp27-none-win_amd64.whl`
 *   Install OpenSSL for Windows
     *   Download and install from [https://slproweb.com/download/Win64OpenSSL-1_0_2g.exe](https://slproweb.com/download/Win64OpenSSL-1_0_2g.exe)
 
