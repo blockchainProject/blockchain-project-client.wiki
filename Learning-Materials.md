@@ -1,5 +1,6 @@
 ## Electron
 [Developing An Electron Edge](https://www.amazon.com/Developing-Electron-Edge-edge-Book-ebook/dp/B01G7TTKSK)
+[Useful resources for developing Electron](https://github.com/sindresorhus/awesome-electron)
 
 ## JavaScript
 [A Smarter Way to Learn JavaScript](https://www.amazon.com/Smarter-Way-Learn-JavaScript-technology-ebook/dp/B00H1W9I6C)
