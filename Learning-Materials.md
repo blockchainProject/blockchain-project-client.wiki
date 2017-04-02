@@ -1,5 +1,5 @@
 ## Electron
-[Developing An Electron Edge](https://www.amazon.com/Developing-Electron-Edge-edge-Book-ebook/dp/B01G7TTKSK)
+[Developing An Electron Edge, PDF available through Benson](https://www.amazon.com/Developing-Electron-Edge-edge-Book-ebook/dp/B01G7TTKSK)
 
 [Useful resources for developing Electron](https://github.com/sindresorhus/awesome-electron)
 
