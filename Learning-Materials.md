@@ -14,6 +14,9 @@
 ## jQuery
 [A Smarter Way to Learn jQuery](https://www.amazon.com/gp/aw/d/B01BN088MM/ref=pd_aw_sim_351_2?ie=UTF8&psc=1&refRID=4MTNACA3XEZAWCZK4N3K&dpPl=1&dpID=8153%2BzzhTZL)
 
+#Openbazaar Protocols
+[How the P2P Network works on Openbazaar](https://docs.openbazaar.org/03.-OpenBazaar-Protocol/)
+
 ## Blockchain
 [Blockchain Revolution](https://www.amazon.com/Blockchain-Revolution-Technology-Changing-Business/dp/1101980133/ref=pd_sbs_14_img_0?_encoding=UTF8&psc=1&refRID=CYHJTBZK5Q6GEVF7VAEQ)
 
