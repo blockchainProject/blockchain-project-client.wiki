@@ -24,3 +24,6 @@
 
 ## GitHub
 [Try Git](https://www.codeschool.com/courses/try-git)
+
+## Learn Undergrads Computer Science online
+[Just some useful resources](https://docs.google.com/spreadsheets/d/1_kdHrT8izbROJNaxGflpcZm2ivsjRGF8j1hMzl3b8O0/htmlview?usp=sharing&sle=true#)
