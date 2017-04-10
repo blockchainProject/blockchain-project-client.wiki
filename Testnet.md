@@ -4,8 +4,8 @@ It is an alternative Bitcoin blockchain for testing. Testnet coins are distinct 
 ### How to run testnet server
 Running it with the '-t' flag will start the server in testnet mode. 
 ```
-Ex. "python openbazaard.py start -t"
-<...>
+(env) TaisukeMinos-MacBook-Pro:blockchain-project-server tai$ python openbazaard.py start -t
+(...)
 2017-04-10 16:24:46+0900 [-] [INFO] Switching to tcp://libbitcoin2.openbazaar.org:9091
 2017-04-10 16:24:54+0900 [-] [INFO] Libbitcoin server online at tcp://libbitcoin2.openbazaar.org:9091
 ```
