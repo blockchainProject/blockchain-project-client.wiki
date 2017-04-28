@@ -1,0 +1,3 @@
+We want to craft a great experience for every size of the screen.  Since this is the desktop application for now, we are looking at anything above **1024px**.
+
+Here is ![popular screen resolutions on the web below](https://techcrunch.com/2012/04/11/move-over-1024x768-the-most-popular-screen-resolution-on-the-web-is-now-1366x768/top-10-screen-resolutions-from-march-2009-to-march-2012-statcounter-global-stats-1/).
